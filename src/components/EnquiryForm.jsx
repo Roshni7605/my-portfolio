@@ -27,9 +27,9 @@ export default function EnquiryForm() {
         }
 
         // Replace these values with your own EmailJS credentials
-        const serviceID = 'service_jq1xfx8';
-        const templateID = 'template_yqpb1h5';
-        const publicKey = 'jHKPK6C3jq3s3QBMb';
+        const serviceID = 'service_0uzmnsu';
+        const templateID = 'template_8pabq83';
+        const publicKey = 'D79hH6C22zUMpm5pj';
 
         const templateParams = {
             from_name: formData.name,

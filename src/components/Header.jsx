@@ -103,8 +103,8 @@ export default function Header() {
 
                     {/* ✨ Download Resume */}
                     <motion.a
-                        href="https://drive.google.com/uc?export=download&id=1sqt9k29pq0xhn3MFg1ZTCvV_NiCB-1ok"
-                        download="Chandrakant_Prasad_Resume.pdf"
+                        href="/Roshni-Java-Devloper-Resume.pdf"
+                        download="Roshni_Mali_Resume.pdf"
                         onClick={handleDownload}
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.95 }}

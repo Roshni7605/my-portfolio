@@ -44,7 +44,7 @@ export default function Footer() {
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.4 }}
         >
-          Designed with ❤️ by Chandrakant Prasad
+          Designed with ❤️ by Roshni Mali
         </motion.div>
       </div>
     </motion.footer>

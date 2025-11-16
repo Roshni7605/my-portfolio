@@ -73,7 +73,7 @@ export default function App() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 1 }}
             >
-              Hi, I’m Chandrakant Prasad 👋
+              Hi, I’m Roshni Mali 👋
             </motion.h1>
 
             <motion.h2
